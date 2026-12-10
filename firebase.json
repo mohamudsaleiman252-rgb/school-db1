@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "school-db-c567c",
+          "appId": "1:164317994331:android:ac24b337608354281d4e7e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "school-db-c567c",
+          "configurations": {
+            "android": "1:164317994331:android:ac24b337608354281d4e7e",
+            "ios": "1:164317994331:ios:9e6846ae04228b891d4e7e",
+            "macos": "1:164317994331:ios:9e6846ae04228b891d4e7e",
+            "web": "1:164317994331:web:b9ec9f066ccecc911d4e7e",
+            "windows": "1:164317994331:web:06f50f4abeb9a00f1d4e7e"
+          }
+        }
+      }
+    }
+  }
+}
